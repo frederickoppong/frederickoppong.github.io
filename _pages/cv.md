@@ -70,6 +70,8 @@ redirect_from:
 
 ## Community service and engagement
 
+[View community service and engagement]({{ '/community-engagement/' | relative_url }}).
+
 - Organising a 2026 Christmas donation drive within Brock University’s Child and Youth Studies department in support of after-school programming for children experiencing homelessness with their families.
 - Co-designed Good Shepherd Non-Profit Homes' organisation-wide policy framework for appropriate AI use (2026) and contributed to staff training materials supporting ethical and responsible adoption.
 - Presented the Brock/YWCA Niagara report *Children’s Experiences of Homelessness in Shelter Living* (March 31, 2026).
