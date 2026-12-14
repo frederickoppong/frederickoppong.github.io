@@ -20,6 +20,13 @@ author_profile: true
   .eng-logo-frame img { display: block; width: 100%; height: 100%; max-height: 58px; object-fit: contain; margin: 0; border: 0; border-radius: 0; }
   .eng-logo-frame img + .eng-fallback { display: none; }
   .eng-fallback { font-size: .72rem; line-height: 1.2; font-weight: 700; color: #414141; text-align: center; }
+  /* Show only the relevant program/event marks from the supplied graphics. */
+  .eng-logo-frame--ywca, .eng-logo-frame--cnoy { position: relative; padding: 0; }
+  .eng-logo-frame--ywca img { position: absolute; width: 400px; height: 400px; max-width: none; max-height: none; left: -8px; top: -14px; object-fit: fill; }
+  .eng-logo-frame--cnoy img { position: absolute; width: 230px; height: 129px; max-width: none; max-height: none; left: -59px; top: -14px; object-fit: fill; }
+  .eng-brand--report { width: 160px; }
+  .eng-logo-frame--report { width: 160px; height: 160px; padding: 0; }
+  .eng-logo-frame--report img { max-height: none; width: 100%; height: 100%; object-fit: contain; }
   .eng-brand-label { font-size: .67rem; line-height: 1.2; font-weight: 600; overflow-wrap: anywhere; }
   .eng-icon { color: #d84315; background: #fff8ee; }
   .eng-icon svg { width: 42px; height: 42px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -43,8 +50,8 @@ author_profile: true
     <p class="eng-more"><a href="https://www.ywcaniagararegion.ca/skills-development">Learn about the FACES program</a></p>
   </div>
   <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://www.ywcaniagararegion.ca/skills-development" aria-label="YWCA Niagara · FACES website"><span class="eng-logo-frame"><img src="https://images.squarespace-cdn.com/content/v1/633b37a5482c2d409718702a/788ec55c-2b6e-4689-9faa-0e4101ee50aa/Instagram%2B%2825%29.png" alt="YWCA Niagara Region logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">YWCA Niagara Region</span></span><span class="eng-brand-label">YWCA Niagara · FACES</span></a>
-    <a class="eng-brand" href="https://brocku.ca/" aria-label="Brock University website"><span class="eng-logo-frame"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Brock_University_Logo_2022.svg/2560px-Brock_University_Logo_2022.svg.png" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock University</span></a>
+    <a class="eng-brand" href="https://www.ywcaniagararegion.ca/skills-development" aria-label="YWCA Niagara · FACES website"><span class="eng-logo-frame eng-logo-frame--ywca"><img src="/images/community-engagement/brock-ywca-report.webp" alt="YWCA Niagara Region logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">YWCA Niagara Region</span></span><span class="eng-brand-label">YWCA Niagara · FACES</span></a>
+    <a class="eng-brand" href="https://brocku.ca/" aria-label="Brock University website"><span class="eng-logo-frame"><img src="/images/community-engagement/brock-university.webp" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock University</span></a>
   </div>
 </article>
 <article class="eng-card">
@@ -65,9 +72,11 @@ author_profile: true
     <p>Presented community-engaged research on the experiences of children living in family shelters, contributing to public dialogue on children's needs, strengths and housing insecurity.</p>
     <p class="eng-more"><a href="{{ '/publications/' | relative_url }}">Read the report and summary</a></p>
   </div>
-  <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://brocku.ca/" aria-label="Brock University website"><span class="eng-logo-frame"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Brock_University_Logo_2022.svg/2560px-Brock_University_Logo_2022.svg.png" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock University</span></a>
-    <a class="eng-brand" href="https://www.ywcaniagararegion.ca/" aria-label="YWCA Niagara Region website"><span class="eng-logo-frame"><img src="https://images.squarespace-cdn.com/content/v1/633b37a5482c2d409718702a/788ec55c-2b6e-4689-9faa-0e4101ee50aa/Instagram%2B%2825%29.png" alt="YWCA Niagara Region logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">YWCA Niagara Region</span></span><span class="eng-brand-label">YWCA Niagara Region</span></a>
+  <div class="eng-logos" aria-label="Brock University and YWCA Niagara Region">
+    <a class="eng-brand eng-brand--report" href="{{ '/publications/' | relative_url }}" aria-label="Brock University and YWCA Niagara Region research report">
+      <span class="eng-logo-frame eng-logo-frame--report"><img src="/images/community-engagement/brock-ywca-report.webp" alt="Joint Brock University and YWCA Niagara Region artwork depicting a child holding a house" loading="lazy" decoding="async" onerror="this.remove()"><span class="eng-fallback">Brock University and YWCA Niagara Region</span></span>
+      <span class="eng-brand-label">Brock University &amp; YWCA Niagara Region</span>
+    </a>
   </div>
 </article>
 <article class="eng-card">
@@ -78,7 +87,7 @@ author_profile: true
     <p class="eng-more"><a href="https://www.startmeupniagara.ca/site/coldest-night-of-the-year">Learn about the local fundraiser</a></p>
   </div>
   <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://cnoy.org/" aria-label="Coldest Night of the Year website"><span class="eng-logo-frame"><img src="https://images.squarespace-cdn.com/content/v1/69b99e109e98994ffc1528b6/1776980589901-3CRVU8WP66W1W96KBJ2Q/Coldest%2BNight%2BLogo%2B%28Primary%29%2BColor%2B-%2BPNG.png" alt="Coldest Night of the Year logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Coldest Night of the Year</span></span><span class="eng-brand-label">Coldest Night of the Year</span></a>
+    <a class="eng-brand" href="https://cnoy.org/" aria-label="Coldest Night of the Year website"><span class="eng-logo-frame eng-logo-frame--cnoy"><img src="/images/community-engagement/coldest-night.webp" alt="Coldest Night of the Year logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Coldest Night of the Year</span></span><span class="eng-brand-label">Coldest Night of the Year</span></a>
     <a class="eng-brand" href="https://www.startmeupniagara.ca/site/coldest-night-of-the-year" aria-label="Start Me Up Niagara website"><span class="eng-logo-frame"><img src="https://d2l4d0j7rmjb0n.cloudfront.net/site/2015/seo/image.png" alt="Start Me Up Niagara logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Start Me Up Niagara</span></span><span class="eng-brand-label">Start Me Up Niagara</span></a>
   </div>
 </article>
@@ -92,7 +101,7 @@ author_profile: true
     <p class="eng-more"><a href="https://brocku.ca/homecoming/">Brock Homecoming</a></p>
   </div>
   <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://brocku.ca/alumni/" aria-label="Brock Alumni Relations website"><span class="eng-logo-frame"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Brock_University_Logo_2022.svg/2560px-Brock_University_Logo_2022.svg.png" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock Alumni Relations</span></a>
+    <a class="eng-brand" href="https://brocku.ca/alumni/" aria-label="Brock Alumni Relations website"><span class="eng-logo-frame"><img src="/images/community-engagement/brock-university.webp" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock Alumni Relations</span></a>
   </div>
 </article>
 <article class="eng-card">
@@ -103,7 +112,7 @@ author_profile: true
     <p class="eng-more"><a href="https://carouselplayers.com/about-carousel-players/">About Carousel Players</a></p>
   </div>
   <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://carouselplayers.com/about-carousel-players/" aria-label="Carousel Players website"><span class="eng-logo-frame eng-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M5 8c6 4 13 4 19 0v14c0 8-5 13-9.5 15C10 35 5 30 5 22z"/><path d="M25 13c6 3 12 3 18 0v14c0 7-5 13-9 15-4-2-7-5-9-10"/><path d="M9 18h3m5 0h3m-9 9q4 4 8 0m12-4h3m4 0h3m-9 9q4-4 8 0"/></svg></span><span class="eng-brand-label">Carousel Players</span></a>
+    <a class="eng-brand" href="https://carouselplayers.com/about-carousel-players/" aria-label="Carousel Players website"><span class="eng-logo-frame"><img src="/images/community-engagement/carousel-players.webp" alt="Carousel Players Theatre School logo" loading="lazy" decoding="async" onerror="this.remove()"><span class="eng-fallback">Carousel Players</span></span><span class="eng-brand-label">Carousel Players</span></a>
     <a class="eng-brand" href="https://firstontariopac.ca/" aria-label="FirstOntario Performing Arts Centre website"><span class="eng-logo-frame"><img src="https://images.squarespace-cdn.com/content/v1/620ca3fa4eb6df2603bacac7/535a5bdb-1ae3-4e10-af50-c8c36bc4be27/sponsor-first-ontario-performing-arts-centre.png" alt="FirstOntario Performing Arts Centre logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">FirstOntario Performing Arts Centre</span></span><span class="eng-brand-label">FirstOntario Performing Arts Centre</span></a>
   </div>
 </article>
@@ -115,7 +124,7 @@ author_profile: true
     <p class="eng-more"><a href="https://www.niagararegion.ca/projects-and-priorities/point-in-time-count/">About Niagara Counts</a></p>
   </div>
   <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://www.niagararegion.ca/projects-and-priorities/point-in-time-count/" aria-label="Niagara Region website"><span class="eng-logo-frame"><img src="https://www.portcolborne.ca/en/news/Niagara%20Region%20Logo.jpg" alt="Niagara Region logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Niagara Region</span></span><span class="eng-brand-label">Niagara Region</span></a>
+    <a class="eng-brand" href="https://www.niagararegion.ca/projects-and-priorities/point-in-time-count/" aria-label="Niagara Region website"><span class="eng-logo-frame"><img src="/images/community-engagement/niagara-region.webp" alt="Niagara Region logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Niagara Region</span></span><span class="eng-brand-label">Niagara Region</span></a>
   </div>
 </article>
 
@@ -128,7 +137,7 @@ author_profile: true
     <p class="eng-more"><a href="https://brocku.ca/social-sciences/child-and-youth-studies/people-in-our-department/rebecca-raby/children-homelessness/">Explore the research project</a></p>
   </div>
   <div class="eng-logos" aria-label="Associated organizations and recognition">
-    <a class="eng-brand" href="https://brocku.ca/" aria-label="Brock University website"><span class="eng-logo-frame"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Brock_University_Logo_2022.svg/2560px-Brock_University_Logo_2022.svg.png" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock University</span></a>
+    <a class="eng-brand" href="https://brocku.ca/" aria-label="Brock University website"><span class="eng-logo-frame"><img src="/images/community-engagement/brock-university.webp" alt="Brock University logo" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="eng-fallback">Brock University</span></span><span class="eng-brand-label">Brock University</span></a>
   </div>
 </article>
 <article class="eng-card">
@@ -143,4 +152,4 @@ author_profile: true
   </div>
 </article>
 
-<p class="eng-logo-note">Organization and event marks identify the initiatives described on this personal academic portfolio; they do not imply endorsement. Where a separate program mark could not be verified, the associated organization’s logo or a neutral symbol is used.</p>
+<p class="eng-logo-note">Organization and event marks identify the initiatives described on this personal academic portfolio; they do not imply endorsement. Where a separate program mark is unavailable, the associated organization’s logo or a neutral symbol is used.</p>
