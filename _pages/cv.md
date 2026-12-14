@@ -72,8 +72,8 @@ redirect_from:
 
 [View community service and engagement]({{ '/community-engagement/' | relative_url }}).
 
-- Organising a 2026 Christmas donation drive within Brock University’s Child and Youth Studies department in support of after-school programming for children experiencing homelessness with their families.
-- Co-designed Good Shepherd Non-Profit Homes' organisation-wide policy framework for appropriate AI use (2026) and contributed to staff training materials supporting ethical and responsible adoption.
+- Organising a 2026 Christmas donation drive within Brock University’s Child and Youth Studies department with the YWCA Niagara Region FACES program, supporting after-school programming for children experiencing homelessness with their families.
+- Through the Good Shepherd Non-Profit Homes HOMES program, co-designed the organisation-wide policy framework for appropriate AI use (2026) and contributed to staff training materials supporting ethical and responsible adoption.
 - Presented the Brock/YWCA Niagara report *Children’s Experiences of Homelessness in Shelter Living* (March 31, 2026).
 - Participated in the 2026 Coldest Night of the Year fundraising walk supporting Start Me Up Niagara.
 - Brock University Alumni Relations, Homecoming Week volunteer (2026).
