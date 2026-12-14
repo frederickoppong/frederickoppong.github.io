@@ -61,11 +61,11 @@ redirect_from:
 ## Awards, scholarships and memberships
 
 - Volunteer of the Year (2026) — recognition for sustained commitment to community building in Niagara Region.
-- Brock University Research Fellowship (2026) — CAD 4,700.
-- Brock University Research Fellowship (2025) — CAD 3,700.
-- Brock University International Fellowship (2025) — CAD 20,500.
-- Trent University International Graduate Scholarship (2022) — CAD 20,000.
-- Trent University Graduate Research Fellowship (2022) — CAD 8,000.
+- Brock University Research Fellowship (2026).
+- Brock University Research Fellowship (2025).
+- Brock University International Fellowship (2025).
+- Trent University International Graduate Scholarship (2022).
+- Trent University Graduate Research Fellowship (2022).
 - Member, Canadian Sociological Association (2025–present).
 
 ## Community service and engagement
