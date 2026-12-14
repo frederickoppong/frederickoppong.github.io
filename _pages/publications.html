@@ -1,36 +1,29 @@
 ---
 layout: archive
-title: "Publications"
+title: "Publications and Reports"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+<p>Peer-reviewed research, community-engaged reports, and manuscripts submitted for review. Published work includes concise summaries and links to original sources.</p>
+{% assign sections = "Journal Articles|Research Reports|Manuscripts Under Review" | split: "|" %}
+{% for section in sections %}
+  <h2 style="color: #d84315; border-bottom: 2px solid #d84315; padding-bottom: 4px;">{{ section }}</h2>
+  {% if section == "Manuscripts Under Review" %}
+    <p><em>These manuscripts are submitted, not published. Research-focus descriptions are based on the CV; public abstracts were not located.</em></p>
+  {% endif %}
+  {% for item in site.data.publications %}
+    {% if item.category == section %}
+      <article style="margin-bottom: 2rem;">
+        <h3 style="margin-bottom: 0.3rem;">{% if item.url %}<a href="{{ item.url }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+        <p style="margin-bottom: 0.4rem;">{{ item.authors | escape }}{% if item.year %} ({{ item.year }}){% endif %}. <em>{{ item.venue | escape }}</em>.</p>
+        <p style="font-size: 0.85em; color: #666; margin-bottom: 0.5rem;"><strong>{{ item.status }}</strong>{% if item.date %} · {{ item.date }}{% endif %}{% if item.pages %} · {{ item.pages }}{% endif %}</p>
+        <p><strong>{{ item.summary_label }}:</strong> {{ item.summary | escape }}</p>
+        {% if item.url %}<p><a href="{{ item.url }}" class="btn btn--primary">{{ item.link_label }}</a></p>{% endif %}
+        {% for source in item.additional_links %}
+          <p style="margin-top: 0; margin-bottom: 0.4rem;"><a href="{{ source.url }}">{{ source.title }}</a></p>
+        {% endfor %}
+      </article>
+    {% endif %}
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+{% endfor %}

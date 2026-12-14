@@ -40,7 +40,7 @@ redirect_from:
 
 <h3 style="color: #d84315; border-bottom: 2px solid #d84315; padding-bottom: 4px;">About</h3>
 
-Frederick Oppong is PhD candidate and multidisciplinary researcher studying how public policies, government practices, and social intersectionality shape the lives of children and youth, particularly regarding homelessness. His work focuses on childhood and migration studies, digital equity, outdoor play, and advancing Sustainable Development Goal 11: Sustainable Cities and Communities. He holds a Master’s degree in Sustainability Studies and a Bachelor of Science in Accounting. Outside of his academic and research work, he enjoys playing soccer, watching anime, and visiting museums.
+Frederick Oppong is a PhD candidate in Child and Youth Studies at Brock University and a multidisciplinary researcher working at the intersections of childhood, family and youth homelessness, migration, digital equity, outdoor play, and housing policy. His research draws on participatory and arts-based approaches with children, qualitative methods, and community-engaged policy and program evaluation. He is a research assistant on a Partnership Development Grant project examining children’s experiences of shelter living in Southern Ontario, and a Mitacs intern collaborating with Niagara Region and Brock University on an equity-based supportive housing funding framework. He holds an MA in Sustainability Studies from Trent University and a BSc in Accounting from the University of Professional Studies, Accra, Ghana. His work contributes to more equitable, sustainable communities. Outside of research, he enjoys playing soccer, watching anime, and visiting museums.
 
 
 ------

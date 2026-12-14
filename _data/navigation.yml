@@ -10,7 +10,7 @@
 main:
   - title: "Media Coverage"
     url: /media/
-  - title: "Publications"
+  - title: "Publications and Reports"
     url: /publications/
   - title: "Academic Presentations"
     url: /talks/   
